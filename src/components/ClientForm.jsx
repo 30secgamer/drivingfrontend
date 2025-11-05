@@ -29,7 +29,8 @@ const ClientForm = () => {
 
   useEffect(() => {
     if (id) {
-      fetch(`http://localhost:5000/api/client/${id}`)
+      fetch(`https://drivingschool-10em.onrender.com/api/client/${id}`)
+
         .then((res) => res.json())
         .then((data) => {
           setForm({
@@ -72,12 +73,12 @@ const ClientForm = () => {
       if (licenseFile) formData.append("licenseFile", licenseFile);
 
       const res = await fetch(
-        `http://localhost:5000/api/client/update/${id}`,
-        {
-          method: "PUT",
-          body: formData,
-        }
-      );
+  `https://drivingschool-10em.onrender.com/api/client/update/${id}`,
+  {
+    method: "PUT",
+    body: formData,
+  }
+);
 
       const data = await res.json();
       setLoading(false);

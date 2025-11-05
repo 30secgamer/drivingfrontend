@@ -9,7 +9,7 @@ const ClientProfileView = ({ onLogout }) => {
   const navigate = useNavigate();
 
   useEffect(() => {
-    fetch(`http://localhost:5000/api/client/${id}`)
+    fetch(`https://drivingschool-10em.onrender.com/api/client/${id}`)
       .then((res) => res.json())
       .then(setClient)
       .catch((err) => console.error("Error fetching client profile:", err));
@@ -57,9 +57,9 @@ const ClientProfileView = ({ onLogout }) => {
           <div className="form-group full"><label>Temporary Address</label><p>{client.temporaryAddress || "N/A"}</p></div>
         </div>
 
- {client.licenseFile && (
+{client.licenseFile && (
   <a
-    href={client.licenseFile}
+    href={`https://drivingschool-10em.onrender.com/${client.licenseFile}`}
     target="_blank"
     rel="noreferrer"
     className="license-link"
@@ -67,6 +67,7 @@ const ClientProfileView = ({ onLogout }) => {
     📄 View License File
   </a>
 )}
+
 
 
 

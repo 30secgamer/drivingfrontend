@@ -10,7 +10,9 @@ const ClientDetails = () => {
   const navigate = useNavigate();
 
   useEffect(() => {
-    fetch(`http://localhost:5000/api/client/${id}`)
+    // CURRENT:
+fetch(`https://drivingschool-10em.onrender.com/api/client/${id}`)
+
       .then((res) => res.json())
       .then(setClient)
       .catch((err) => console.error("Error fetching client details:", err));
@@ -20,7 +22,8 @@ const ClientDetails = () => {
     if (!window.confirm("Are you sure you want to delete this client?")) return;
     setDeleting(true);
     try {
-      const res = await fetch(`http://localhost:5000/api/client/${id}`, { method: "DELETE" });
+     const res = await fetch(`https://drivingschool-10em.onrender.com/api/client/${id}`, { method: "DELETE" });
+
       if (res.ok) {
         alert("Client deleted successfully!");
         navigate("/clients");

@@ -13,7 +13,8 @@ const ClientDashboard = () => {
 
     const fetchData = async () => {
       try {
-        const res = await fetch(`http://localhost:5000/api/client/${clientId}`, {
+        const res = await fetch(`https://drivingschool-10em.onrender.com/api/client/${clientId}`, {
+
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -64,7 +65,8 @@ const ClientDashboard = () => {
         {client.photo && (
           <div style={styles.photoContainer}>
             <img
-              src={`http://localhost:5000/${client.photo}`}
+             src={`https://drivingschool-10em.onrender.com/${client.photo}`}
+
               alt="Client"
               style={styles.photo}
             />

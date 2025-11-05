@@ -10,7 +10,7 @@ const Home = () => {
       {/* 🔝 Navigation Bar */}
       <nav className="navbar">
         <div className="logo" onClick={() => navigate("/")}>
-          🚗 Benz Driving School
+           Benz Driving School
         </div>
 
         <div

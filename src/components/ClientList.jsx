@@ -9,7 +9,8 @@ const ClientList = () => {
   const navigate = useNavigate();
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/client")
+    fetch("https://drivingschool-10em.onrender.com/api/client")
+
       .then((res) => res.json())
       .then((data) => {
         setClients(data);
